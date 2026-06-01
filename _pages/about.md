@@ -11,13 +11,13 @@ redirect_from:
 I'm a postdoctoral researcher at the 
 [Software Technology Group](https://www.stg.tu-darmstadt.de),
 [TU Darmstadt](https://www.tu-darmstadt.de/index.en.jsp).
-My research focuses on automated reasoning, neurosymbolic AI, software verification/ static analysis, and tool development for safety- and mission-critical C code.
+My research focuses on automated reasoning, neuro-symbolic AI, software verification, static analysis, and tool development, with past projects targeting safety- and mission-critical C code.
 Notable projects include working with the CBMC development team at AWS (a bounded model checker for C/C++) on scaling bounded to unbounded verification.
 Also at AWS, I formally verified memory- and thread-safety of FreeRTOS' multi-core scheduler.
 I have a strong development background in Rust, Python and C++.
 
 
-## Neurosymbolic AI for Code Reasoning
+## Neuro-symbolic AI for Code Reasoning
 In recent years, we've seen remarkable advances in generative AI through large language models (LLMs).
 They are capable of writing code, mimicking human reasoning processes and making complex decisions.
 Yet, they severely suffer from hallucinations, i.e., producing reasonably seeming but incorrect results,
@@ -27,15 +27,14 @@ To address this, my research focuses on combining neural and symbolic approaches
 By integrating LLMs with formal verification techniques, I aim to make AI-driven reasoning both intelligent and verifiable, and ultimately to make formal verification scalable.
 
 
+## LLM-First Verification-Aware Programming Language
+Generating provably correct code with LLMs is a promising direction for eliminating entire classes of bugs and vulnerabilities. 
+LLMs often get the high-level proof intuition right, but struggle with low-level details. 
+A key reason is that in existing verifiers, source-level control flow does not align with the underlying proof structure, hiding relevant learning signals from the model.
 
-## Tooling For Automated Reasoning About C
-Deductive verification of C code is often more complex than writing the code itself.
-This is partly due to the inherent difficulty of verification, but also to the fact that state-of-the-art verifiers are not designed with usability in mind. 
-Proof languages and automation have not kept pace with the advances seen in mainstream programming languages over recent decades. 
-As a result, users must often spell out proof details that could, in principle, be inferred automatically.
-
-To make verification more accessible, I am developing a new, ergonomic deductive verifier for C (based on separation logic). 
-The current research focus is on automating reasoning about heap data structures, significantly reducing the manual overhead involved in specifying proof details.
+To this end, I am developing a programming language built around this insight: 
+one where control flow is aligned with the proof tree, and reasoning happens at a coarse-grained level that matches how LLMs naturally operate. 
+The goal is to maximize the learning signal available to the model while minimizing the proof burden, making provably correct code generation a practical reality.
 
 
 
@@ -85,9 +84,9 @@ table, tr, td {
 }
 </style>
 
-Automated Reasoning   | Program Verification & Static Analysis
-Neurosymbolic AI      | Proof Automation
-Agentic AI            | Programming Languages & Tooling
+Neuro-Symbolic AI                       | Automated Reasoning   
+Verifier-Guided Reinforcement-Learning  | Software Verification
+Agentic AI                              | Programming Languages & Tooling
 
 
 ## Dissertation
