@@ -32,7 +32,7 @@ Generating provably correct code with LLMs is a promising direction for eliminat
 LLMs often get the high-level proof intuition right, but struggle with low-level details. 
 A key reason is that in existing verifiers, source-level control flow does not align with the underlying proof structure, hiding relevant learning signals from the model.
 
-To this end, I am developing a programming language built around this insight: 
+To this end, I am developing a verification-aware programming language built around this insight: 
 one where control flow is aligned with the proof tree, and reasoning happens at a coarse-grained level that matches how LLMs naturally operate. 
 The goal is to maximize the learning signal available to the model while minimizing the proof burden, making provably correct code generation a practical reality.
 
