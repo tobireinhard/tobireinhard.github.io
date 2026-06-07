@@ -84,9 +84,8 @@ table, tr, td {
 }
 </style>
 
-Neuro-Symbolic AI                       | Automated Reasoning   
-Verifier-Guided Reinforcement-Learning  | Software Verification
-Agentic AI                              | Programming Languages & Tooling
+Neuro-Symbolic AI                       | Automated Reasoning & Software Verification 
+Verifier-Guided Reinforcement-Learning  | Programming Languages & Tooling
 
 
 ## Dissertation
