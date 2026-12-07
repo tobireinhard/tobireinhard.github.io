@@ -11,20 +11,29 @@ redirect_from:
 I'm a postdoctoral researcher at the 
 [Software Technology Group](https://www.stg.tu-darmstadt.de),
 [TU Darmstadt](https://www.tu-darmstadt.de/index.en.jsp).
-My research focuses on automated reasoning, neuro-symbolic AI, software verification, static analysis, and tool development, with past projects targeting safety- and mission-critical C code.
+My research focuses on neuro-symbolic AI, verifiable agentic AI, automated reasoning, and software verification, with past projects targeting safety- and mission-critical C code.
 Notable projects include working with the CBMC development team at AWS (a bounded model checker for C/C++) on scaling bounded to unbounded verification.
 Also at AWS, I formally verified memory- and thread-safety of FreeRTOS' multi-core scheduler.
 I have a strong development background in Rust, Python and C++.
 
 
-## Neuro-symbolic AI for Code Reasoning
+## Neuro-symbolic AI
 In recent years, we've seen remarkable advances in generative AI through large language models (LLMs).
 They are capable of writing code, mimicking human reasoning processes and making complex decisions.
 Yet, they severely suffer from hallucinations, i.e., producing reasonably seeming but incorrect results,
 which diminishes their reliability in critical fields like program verification and analysis.
 
-To address this, my research focuses on combining neural and symbolic approaches to reasoning about code.
+To address this, my research focuses on combining neural and symbolic approaches to reasoning about code and agent behavior.
 By integrating LLMs with formal verification techniques, I aim to make AI-driven reasoning both intelligent and verifiable, and ultimately to make formal verification scalable.
+
+
+## Verifiable Guardrails for Agentic AI
+AI agents increasingly act autonomously, e.g., by calling tools, accessing data, or modifying systems.
+Today's guardrails are mostly heuristic and offer no hard guarantees about what an agent will or won't do.
+
+I am working on making such guardrails formally verifiable using the Lean proof assistant:
+policies are specified in Lean, and before acting, an agent writes a plan of its next steps together with a Lean proof that the plan complies with the policy.
+The proof is checked mechanically, turning guardrails from best-effort filters into hard guarantees.
 
 
 ## LLM-First Verification-Aware Programming Language
@@ -85,7 +94,7 @@ table, tr, td {
 </style>
 
 Neuro-Symbolic AI                       | Automated Reasoning & Software Verification 
-Verifier-Guided Reinforcement-Learning  | Programming Languages & Tooling
+Verifiable Guardrails for Agentic AI  | Programming Languages & Tooling
 
 
 ## Dissertation
